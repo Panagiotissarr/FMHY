@@ -16,7 +16,7 @@
 * [JustFreeBooks](https://www.justfreebooks.info/), [Reading CSE](https://cse.google.com/cse?cx=006516753008110874046:s9ddesylrm8) / [2](https://cse.google.com/cse?cx=006516753008110874046:rc855wetniu) / [3](https://cse.google.com/cse?cx=e9657e69c76480cb8) / [4](https://cse.google.com/cse?cx=c46414ccb6a943e39) or [Recherche](https://recherche-ebook.fr/en/) - Multi-Site Book Search
 * [Internet Archive](https://archive.org/details/texts) - Books / Audiobooks / Magazines / Newspapers / [Tools](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage/#wiki_internet_archive_tools)
 * [Open Library](https://openlibrary.org/) - Books / [GitHub](https://github.com/internetarchive/openlibrary)
-* [WeLib](https://welib.gl/) - Anna's Archive Mirror / Account Required for Downloads / [Unofficial](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/welib-note.md)
+* [WeLib](https://welib.gl/) - Anna's Archive Mirror / [Unofficial](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/welib-note.md)
 * [BookSee](https://en.booksee.org/) - Book Search / Download
 * [BDeBooks](https://bdebooks.com/en/ebooks/) - Books / Download
 * [⁠eBookoz](https://ebookoz.net/) - Books / Download / Forum
@@ -214,18 +214,18 @@
 * 🌐 **[EverythingMoe](https://everythingmoe.com/section/novel)** - Light Novel Sites Index / [Subreddit](https://www.reddit.com/r/everythingmoe/) / [Discord](https://discord.gg/GuueaDgKdS)
 * 🌐 **[The Index](https://theindex.moe/library/novels)** - Light Novel Site Index / [Discord](https://discord.gg/Snackbox) / [Wiki](https://thewiki.moe/)
 * ⭐ **[NovelCool](https://www.novelcool.com/)** - Online Reading
-* ⭐ **[WuxiaClick](https://wuxia.click/)** - Online Reading
-* ⭐ **[⁠NovelFire](https://novelfire.net/)** or [NovelPhoenix](https://novelphoenix.com/) - Online Reading
+* ⭐ **[WuxiaClick](https://wuxia.click/)** - Online Reading / [Discord](https://discord.gg/GjQjZvpTNF)
+* ⭐ **[NovelPhoenix](https://novelphoenix.com/)** - Online Reading
 * [LNORI](https://lnori.com/) - Online Reading / Downloads
 * [Wuxiabox](https://www.wuxiabox.com/) - Online Reading
-* [⁠Cyrisia](https://cyrisia.com/) - Online Reading
+* [⁠Cyrisia](https://cyrisia.com/) - Online Reading / [Discord](https://discord.gg/D658v592RV)
 * [WuxiaSpot](https://www.wuxiaspot.com/) - Online Reading
 * [⁠ReChapters](https://www.rechapters.com/) - Online Reading
 * [WTR-LAB](https://wtr-lab.com/) - Online Reading / Requires Sign-Up for AI Translations
 * [Translated Light Novels](https://rentry.co/FMHYB64#translated-light-novels) - Downloads
 * [⁠jnovels](https://jnovels.com/) - Downloads
 * [MP4DIRECTS](https://mp4directs.com/) - Downloads
-* [Wuxia World](https://wuxiaworld.site/) - Online Reading
+* [Wuxia World](https://wuxiaworld.site/) - Online Reading / [Discord](https://discord.gg/kAg83YMJYN)
 * [Ranobes](https://ranobes.top/) - Online Reading
 * [NovelBuddy](https://novelbuddy.me/) - Online Reading
 * [ReadNovelFull](https://readnovelfull.com) - Online Reading
@@ -235,7 +235,7 @@
 * [Armaell's Library](https://armaell-library.net/) - Downloads
 * [Baka-Tsuki](https://www.baka-tsuki.org) - Online Reading
 * [NovelArchive](https://novelarchive.cc/) - Online Reading / Downloads
-* [WuxiaWorld.com](https://www.wuxiaworld.com/) - Online Reading
+* [WuxiaWorld.com](https://www.wuxiaworld.com/) - Online Reading / [Discord](https://discord.gg/wuxiaworld)
 * [⁠WuxiaDreams](https://wuxiadreams.com/) - Online Reading
 * [AsianHobbyist](https://www.asianhobbyist.com/) - Online Reading
 * [Ocean of EPUB](https://oceanofepub.net/) - Downloads
@@ -246,6 +246,7 @@
 * [WebNovel.com](https://www.webnovel.com/) - Web Novels
 * [Royal Road](https://www.royalroad.com/) - Web Novels
 * [Scribblehub](https://www.scribblehub.com/) - Web Novels
+* [⁠Inkserial](https://inkserial.live/) - Chinese Web Novel Translations
 * [Novels.pl](https://www.novels.pl/) - Novels / Audio Recordings
 * [Baka-Tsuki](https://www.baka-tsuki.org/project/?title=Main_Page) - Novels / Audio Recordings
 * [LN-Crawler-Colab](https://colab.research.google.com/github/HongYue1/LightNovel-Crawler-Colab/blob/main/lightnovel_crawler.ipynb) / [GitHub](https://github.com/HongYue1/LightNovel-Crawler-Colab), [Lightnovel Crawler](https://github.com/dipu-bd/lightnovel-crawler/), [novel-downloader](https://greasyfork.org/en/scripts/406070) or [anime-dl](https://github.com/vrienstudios/anime-dl) - Light Novel Downloaders
@@ -296,6 +297,7 @@
 * ↪️ **[Worldwide News Sites](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/misc#wiki_.25BA_news)**
 * ⭐ **[Mobilism Newspapers](https://forum.mobilism.org/viewforum.php?f=123)** / [User Ranks](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/mobilism-ranks.md)
 * ⭐ **[Google Newspaper Search](https://news.google.com/newspapers)**
+* ⭐ **[⁠English Trunk](https://t.me/trunkietrunk)** - Telegram
 * [SoftArchive](https://softarchive.download/newspapers)
 * [Meta-Press](https://www.meta-press.es/) - Newspaper Search
 * [EngNewspapers](https://vk.com/engnewspapers) - Telegram
@@ -344,7 +346,7 @@
 
 * ⭐ **[NEPU Audiobooks](https://nepu.io/ebooks)**, [2](https://nepu.io/ebooks), [3](https://nepu.app/ebooks), [4](https://nepu.is/ebooks) / [Status](https://rar.to/) / [Discord](https://discord.gg/nepu)
 * [FullLengthAudiobooks](https://fulllengthaudiobooks.com/)
-* [Mapple](https://mapple.fun/audiobooks)
+* [Mapple](https://mapple.fun/audiobooks) / [Telegram](https://t.me/mapple_tv)
 * [HotAudioBooks](https://hotaudiobooks.com/)
 * [Parable](https://252537486.xyz/), [2](https://430117728.xyz/), [3](https://028426552.xyz/), [4](https://006947976.xyz/)
 * [BookAudiobook](https://bookaudiobooks.com/)
@@ -369,10 +371,9 @@
 
 # ► Visual Media
 
-* ↪️ **[Visual Novel Resources](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/game-tools#wiki_.25B7_visual_novel_tools)**
-
 ## ▷ Comics
 
+* ↪️ **[Visual Novel Resources](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/game-tools#wiki_.25B7_visual_novel_tools)**
 * ⭐ **[BatCave](https://batcave.biz/)** - May Require VPN / [Telegram](https://t.me/+0Fcqxn4BK4Q1NzM1)
 * ⭐ **[GetComics](https://getcomics.org/)** - Download Comics / [Bulk Downloader](https://github.com/moistfella/comic-book-downloader) / [Discord](https://discord.com/invite/G7UwGPZDJ7)
 * ⭐ **[ComicBookPlus](https://comicbookplus.com/)** - Golden Age Comics
@@ -421,13 +422,13 @@
 * 🌐 **[⁠JustIndex](https://justindex.cc/)** - Manga Site Index / [Mirrors](https://projectjust.xyz/) / [Subreddit](https://www.reddit.com/r/ProjectJust) / [Discord](https://discord.gg/P3yqksmGun)
 * 🌐 **[Rawmangaz](https://clarasguide.valeena.workers.dev/Guides/rawmangaz/)** - List of Raw Manga Sites
 * ⭐ **[Kagane](https://kagane.org/)**
-* ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://manga.st/), [3](https://mangadot.st/), [4](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)
+* ⭐ **[MangaDot](https://mangadot.net/)**, [2](https://mangadot.to/) / [Matrix](https://fuckdm.ca/)
 * ⭐ **[Weeb Central](https://weebcentral.com/)**
 * ⭐ **[Atsumaru](https://atsu.moe/)** / [Discord](https://discord.gg/Tj4QmEF4uV)
 * ⭐ **[Toonkotsu](https://toonkotsu.com/)**
 * ⭐ **[⁠OniSaga](https://onisaga.com/)**
 * ⭐ **[MangaDex](https://mangadex.org/)** - Account Required / [Downloader](https://mangadex-dl.mansuf.link/) / [Wiki](https://wikidex.tr25.es/) / [Subreddit](https://www.reddit.com/r/mangadex/) / [Discord](https://discord.gg/mangadex)
-* ⭐ **[⁠Comix](https://comix.to/)**, [2](https://comix.ws/) / [Subreddit](https://reddit.com/r/comix) / [Discord](https://discord.com/invite/kZgWWHUj22)
+* ⭐ **[⁠Comix](https://comix.li/)**, [2](https://comix.st/), [3](https://comix.ws/) / [Mirrors](https://mycomix.info/) / [Discord](https://discord.com/invite/kZgWWHUj22)
 * ⭐ **[Nyaa Manga / LNs](https://nyaa.si/?f=0&c=3_0&q=)** - Torrents
 * [MangaFire](https://mangafire.to/) / [Subreddit](https://www.reddit.com/r/Mangafire/) / [Discord](https://discord.com/invite/KRQQKzQ6CS)
 * [MangaNato](https://www.manganato.gg/), [2](https://www.nelomanga.net/), [3](https://www.mangakakalot.gg), [4](https://www.natomanga.com/) / [Discord](https://discord.gg/Qhz84GGvE9)
@@ -547,6 +548,7 @@
 * [Tradepub](https://knowfree.tradepub.com/)
 * [eBookRoom](https://t.me/eBookRoom)
 * [BookGoldMine](https://www.bookgoldmine.com/)
+* [⁠Wish4Book](https://wish4book.net/)
 * [⁠muscatnonfiction](https://t.me/muscatnonfiction)
 * [SuperKuh](http://erewhon.superkuh.com/library/)
 * [⁠InfoBooks](https://www.infobooks.org/)
@@ -558,7 +560,9 @@
 * [OpenEdition](https://www.openedition.org/) - Books / Journals
 * [JSTOR](https://www.jstor.org/) - Books / Journals
 * [UCL Press](https://www.uclpress.co.uk/) - Books / Journals
+* [](https://doabooks.org/) -
 * [2012 Book Archive](https://2012books.lardbucket.org/) - Creative Commons Books
+* [⁠DOAB](https://doabooks.org/) - Open Access Books 
 * [CK-12](https://www.ck12.org/browse/) - Interactive Textbooks
 * [Bookishfrenzy](https://t.me/premium_ebooks) - Books / Exam Books
 * [Digital Libraries / Archives](https://oedb.org/ilibrarian/250-plus-killer-digital-libraries-and-archives/) - Online University Libraries

@@ -219,7 +219,7 @@
 * [Wikibook Recipes](https://wikibooks.org/wiki/Category:Cookbook) - Recipe Wiki
 * [Epicurious](https://www.epicurious.com/) - Recipe Search / Index
 * [PublicDomainRecipes](https://publicdomainrecipes.com/) - Recipe Search / [GitHub](https://github.com/ronaldl29/public-domain-recipes)
-* [Recipe Search](https://recipe-search.typesense.org/) - Recipe Search
+* [Recipe Search](https://recipe-search.typesense.org/) - Recipe Search / [GitHub](https://github.com/typesense/showcase-recipe-search)
 * [Hari Recipes](https://hari.recipes/) - Recipe Search
 * [⁠Delicious Recipes](https://www.gzrecipes.com/en/) - Recipe Search
 * [KitchenAid](https://www.kitchenaid.com/recipes.html) - Recipe Search
@@ -367,7 +367,7 @@
 * [dropkickd](https://dropkickd.com/) - Rate / Track Wrestling Events
 * [CageMatch](https://www.cagematch.net/) - Wrestling Promotion Database
 * [⁠FotMob](https://www.fotmob.com/) - Football Stats Platform
-* [⁠MatchSimulator](https://matchsimulator.com/) - Football League Simulator
+* [⁠MatchSimulator](https://matchsimulator.com/) - Football League Simulator / [Discord](https://discord.gg/nvtZUQ8aVT)
 * [HatTrick](https://www.hattrick.org/) - Multiplayer Football League Manager
 * [⁠Futez](https://www.futez.com.br/) - Rate / Review Football Matches
 * [⁠raceweek.io](https://raceweek.io/) - Motorsports Calendar
@@ -1217,7 +1217,7 @@
 * [Technical City](https://technical.city/) - Tech / Hardware Comparisons
 * [Techspecs](https://techspecs.io/) - Tech / Hardware Comparisons
 * [ComparisonTabl.es](https://comparisontabl.es/) - Compare E-Readers, Phones, Speakers, etc.
-* [⁠r/HTBuyingGuides](https://www.reddit.com/r/HTBuyingGuides/) - Home Theater Buying Guides
+* [⁠AVS Forum](https://www.avsforum.com/) or [⁠r/HTBuyingGuides](https://www.reddit.com/r/HTBuyingGuides/) - Home Theater Communities / Reviews
 * [VRcompare](https://vr-compare.com/) - VR & AR Headset Comparisons
 * [⁠The Great MicroSD Card Survey](https://www.bahjeez.com/the-great-microsd-card-survey/) - MicroSD Tests / Comparisons
 * [DrawTab](https://docs.sevenpens.com/drawtab) - Drawing Tablet Info / Wiki
@@ -1443,6 +1443,7 @@
 * ⭐ **[TinyWow](https://tinywow.com/)** - Text / Image / PDF / File
 * ⭐ **[⁠HeyTools](https://heytools.app/)** - Text / PDF / Image / Code
 * ⭐ **[PineTools](https://pinetools.com/)** - Text / Multimedia / Colors / Code
+* [⁠Jellykit](https://jellykit.site/) - Image / Text / Code / PDF
 * [⁠Ou0.cc](https://ou0.cc/) - Text / Social Media / Code / Multimedia
 * [GoOnlineTools](https://goonlinetools.com/) - Text / Encode-Decode / Code / Random / Image
 * [⁠99Tools](https://99tools.net/) - Text / Encode-Decode / Code / Random / Image
@@ -1450,13 +1451,10 @@
 * [Framasoft](https://degooglisons-internet.org/) - Text / Collaboration
 * [10015.io](https://10015.io/) - Text / Image / Code / Colors
 * [⁠ClipZeal](https://clipzeal.com/) - Video / Audio / Image / GIF
-* [⁠VidhyaGen](https://vidhyagen.com/) - Image / PDF / Text
 * [ToolBox](https://footrue.com/) - Image / Text / Code / PDF
-* [⁠Jellykit](https://jellykit.site/) - Image / Text / Code / PDF
 * [Private.coffee](https://private.coffee/services.html) - Text / Code
 * [RandomTools](https://randomtools.io/) - Social Media / Text / Image / Code
 * [delphitools](https://delphi.tools/) - Social Media / Text / Image
-* [MajorGeeks Tools](https://tools.majorgeeks.com/) - Social Media / Text / Image / Code
 * [OmniTools](https://omnitools.app/) - Social Media / Text / Image / Code
 * [⁠ToolKnit](https://toolknit.com/) - Image / Video / PDF / Audio / File
 * [⁠WebBrowserTools](https://webbrowsertools.com/) - Code / Text / Image
@@ -1658,7 +1656,6 @@
 * [Zoomquilt](https://www.zoomquilt.org/) / [2](https://zoomquilt2.com/), [Infinite Zoom](https://infinitezoom.net/) or [Arkadia](https://arkadia.xyz/) - Infinite Zooming Paintings
 * [Blue Ball Machine 2](https://blueballmachine2.ytmnd.com/) - Full Page Chain Reaction Image
 * [YourNameInLandsat](https://science.nasa.gov/specials/your-name-in-landsat/) - Spell Anything via Satellite Images
-* [Useless Certifications](https://uselesscertifications.com/) - Useless Certifications
 * [Anime Girls Holding Programming Books](https://cat-milk.github.io/Anime-Girls-Holding-Programming-Books/)
 * [webgbcam](https://maple.pet/webgbcam/) - Game Boy Camera in Browser
 * [Terminal Video Player](https://github.com/TheRealOrange/terminalvideoplayer) - Cursed Terminal Video Player
@@ -1751,7 +1748,7 @@
 * [Jellify](https://sc420.github.io/jellify-ur-website/) - Turn Websites to Jelly / [GitHub](https://github.com/sc420/jellify-ur-website)
 * [Ballooning](https://alexanderperrin.com.au/triangles/ballooning/) - Procedurally Generated Balloon Simulator
 * [Tamajoji](https://aericode.itch.io/tamajoji) - Browser Tamagotchi
-* [Our World of Text](https://ourworldoftext.com/), [TextWall](https://tw.2s4.me/) or [OurWorldOfText](https://www.yourworldoftext.com/) - Infinite Community Text Grid
+* [Our World of Text](https://ourworldoftext.com/), [TextWall](https://tw.2s4.me/) or [YourWorldOfText](https://www.yourworldoftext.com/) - Infinite Community Text Grid
 * [This Is Sand](https://thisissand.com/) - Make Sand Art
 * [Orb.Farm](https://orb.farm/) - Virtual Aquatic Ecosystem
 * [3DTuning](https://www.3dtuning.com/) - Build 3D Cars

@@ -34,6 +34,7 @@
 * ⭐ **[Paster](https://paster.net/)** - Multi-Syntax / Markdown Support
 * ⭐ **[Katbin](https://katb.in/)** - Plain Text / [GitHub](https://github.com/sphericalkat/katbin)
 * [Text.is](https://text.is/) - Markdown Support
+* [⁠Linx](https://linx.sny.sh/paste) -  Markdown Support / Custom URLs / [GitHub](https://github.com/gabe565/linx-server)
 * [Bpaste](https://bpa.st/), [2](https://bpa.st/) - Multi-Syntax / Markdown Support / [GitHub](https://github.com/supakeen/pinnwand)
 * [snowbin](https://pastes.fmhy.net/), [2](https://paste.fmhy.net/) - Markdown Support / [GitHub](https://github.com/fmhy/snowbin)
 * [Pastebin.com](https://pastebin.com/) - Multi-Syntax / [Proxy](https://pastebinp.com/)
@@ -43,7 +44,6 @@
 * [⁠Codepasta](https://codepasta.app/) - Multi-Syntax / Markdown Support
 * [lesma](https://lesma.eu/) - Multi-Syntax / [GitLab](https://gitlab.com/ogarcia/lesma)
 * [Pastee](https://pastee.dev/) - Multi-Syntax / [Discord](https://discord.com/invite/WQJ8z5G)
-* [pst.moe](https://pst.moe/) - Multi-Syntax
 * [pastes.dev](https://pastes.dev/) - Multi-Syntax / [GitHub](https://github.com/lucko/paste)
 * [NoPaste](https://nopaste.boris.sh/) - Multi-Syntax / [GitHub](https://github.com/bokub/nopaste)
 * [⁠Pastefy](https://pastefy.app/) - Multi-Syntax / [Discord](https://go.intera.dev/discord) / [GitHub](https://github.com/interaapps/pastefy)
@@ -84,7 +84,7 @@
 * [Translator++](https://dreamsavior.net/) or [Renpy Translator](https://github.com/anonymousException/renpy-translator) - CAT For Games
 * [⁠Translumo](https://github.com/ramjke/Translumo) - Real-Time Translation Tool
 * [Poedit](https://poedit.com/) - Software Translation / [GitHub](https://github.com/vslavik/poedit)
-* [Morsecode World](https://morsecode.world/) or [The Morse Lab](https://themorselab.com/) - Morse Code Translation Tools
+* [Morsecode World](https://morsecode.world/), [⁠Morse Code Translator](http://translatorcodemorse.com/) or [The Morse Lab](https://themorselab.com/) - Morse Code Translators
 * [Sign Translate](https://rylo.com/sign/translate/) - Text to Sign-Language Video Translator
 * [Text to Sign](https://wecapable.com/tools/text-to-sign-language-converter/) - Sign Language Translator
 * [⁠Braille Translator](https://wecapable.com/braille-translator/) - Braille Translator
@@ -113,7 +113,7 @@
 * ⭐ **[CyberChef](https://gchq.github.io/CyberChef/)** / Web / [GitHub](https://github.com/gchq/CyberChef)
 * ⭐ **[Base64 Decode](https://www.base64decode.org/)** or [base64.run](https://base64.run/) - Base64 Specific / Web
 * ⭐ **[Auto Decoder](https://greasyfork.org/en/scripts/485772-fmhy-base64-auto-decoder)** - Auto-Decode B64 Links on Pastebins
-* [Ciphey](https://github.com/Ciphey/Ciphey) - Automated Decryption Tool / Windows, macOS, Linux
+* [Ciphey](https://github.com/bee-san/Ciphey) - Automated Decryption Tool / Windows, macOS, Linux
 * [Online Tools](https://emn178.github.io/online-tools/index.html) / Web
 * [cryptii](https://cryptii.com/) or [DenCode](https://dencode.com/) / Web
 * [quipqiup](https://www.quipqiup.com/) or [dCode](https://www.dcode.fr/en) - Cryptogram Solvers / Web
@@ -157,7 +157,7 @@
 * [CopyChar](https://copychar.cc/) - Special Characters Index
 * [Graphemica](https://graphemica.com/) - Typography Reference
 * [Unifoundry](https://unifoundry.com/) - Unifont Repository
-* [emotes.io](https://emotes.io/), [CuteSymbols](https://www.cutesymbols.net/) / [2](https://www.textemoji.org/), [⁠Kaomoji](https://kaomojicopypaste.org/), [cutesymbols.io](https://cutesymbols.io/) or [GetSymbol](https://www.getsymbol.net/) - Copy Unicode Emotes
+* [emotes.io](https://emotes.io/), [CuteSymbols](https://www.cutesymbols.net/) / [2](https://www.textemoji.org/), [⁠Kaomoji](https://kaomojicopypaste.org/), [⁠KaomojiBox](https://kaomojibox.com/), [cutesymbols.io](https://cutesymbols.io/) or [GetSymbol](https://www.getsymbol.net/) - Unicode Emotes
 * [Character Map](https://github.com/character-map-uwp/Character-Map-UWP) - Custom Font & Emojis / Windows
 
 ***
@@ -258,6 +258,7 @@
 * [tldraw](https://www.tldraw.com/) - Whiteboard
 * [DGM](https://app.dgmjs.dev/) - Whiteboard
 * [NotebookCast](https://www.notebookcast.com/) - Whiteboard
+* [Drawdy](https://drawdy.io/) - Whiteboard
 * [WebWhiteboard](https://webwhiteboard.com/) - Whiteboard
 * [Drawnix](https://drawnix.com/) - Whiteboard / [GitHub](https://github.com/plait-board/drawnix/blob/develop/README_en.md)
 * [WBO](https://wbo.ophir.dev/) - Whiteboard
@@ -300,6 +301,7 @@
 * [NotesOnline](https://notesonline.org/) - Local Saves
 * [PasteePad](https://pasteepad.com/) - Local Saves / [GitHub](https://github.com/glauberramos/pastee)
 * [Shrib](https://shrib.com/) - Local / Cloud Saves
+* [⁠Textria](https://textria.ru/en/app/) - Local / Cloud Saves
 * [MemOnNotepad](https://www.memonotepad.com/) - Local / Cloud Saves
 * [Write Box](https://write-box.appspot.com/) - Local / Cloud Saves
 * [dDocs](https://docs.fileverse.io/) - Cloud Saves / [GitHub](https://github.com/fileverse/fileverse-ddocs)
@@ -567,6 +569,7 @@
 * [DFonts](https://www.dfonts.org/)
 * [⁠FontYukle](https://www.fontyukle.net/)
 * [⁠Font.Download](https://font.download/)
+* [⁠Unblast](https://unblast.com/fonts/)
 * [Free Font Download](https://www.freefontdownload.org/)
 * [Font Spring](https://www.fontspring.com/free)
 * [⁠FontBolt](https://www.fontbolt.com/)

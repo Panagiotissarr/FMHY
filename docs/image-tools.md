@@ -51,16 +51,17 @@
 ## ▷ Content Removers
 
 * ⭐ **[Rembg](https://github.com/danielgatis/rembg)** - Background Remover / Windows, macOS, Linux, Docker
+* ⭐ **[BGBYE](https://bgbye.io/)** - Background Remover / Web / [GitHub](https://github.com/MangoLion/bgbye)
 * [wipe.photos](https://wipe.photos/) or [HAMA](https://www.hama.app/) - Object Removers / Web
 * [⁠BG0](https://bg0.dev/) - Background Remover / Web / [GitHub](https://github.com/opencoredev/bg0)
 * [Pixelcut](https://www.pixelcut.ai/background-remover) - Background Remover / Web
 * [⁠BRIA RMBG 3.0](https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0) - Background Remover / Web
 * [Adobe Express Background Remover](https://www.adobe.com/express/feature/image/remove-background) - Background Remover / Web
 * [Cutout](https://scadavide55.github.io/cutout/) - Background Remover / Web / [GitHub](https://github.com/scadavide55/cutout)
-* [BG Bye](https://bgbye.io/) - Background Remover / Web / [GitHub](https://github.com/MangoLion/bgbye)
 * [⁠BrainDeadBackgroundRemover](https://github.com/BizaNator/BrainDeadBackgroundRemover) - Background Remover / Windows
 * [⁠OpenScissors](https://github.com/L-at-nnes/OpenScissors) - Background Remover / Windows, macOS, Linux
 * [Segment Anything](https://aidemos.meta.com/segment-anything) - Visual Segmentation / Web
+* [⁠BEN3](https://github.com/PramaLLC/BEN3) - Background Remover 
 
 ***
 
@@ -231,6 +232,7 @@
 * [⁠UTDR SoupGen](https://github.com/SoupTaels/UTDR-SoupGen) or [Undertale Textbox Gen](https://www.demirramon.com/generators/undertale_text_box_generator) - ⁠Undertale / Deltarune Text Box Generators
 * [⁠OneShot Textbox Generator](https://www.nikodev.xyz/textbox) - OneShot Text Box Generator
 * [Objection!](https://objection.lol/) - Ace Attorney Courtroom / Objection Generator
+* [⁠Madden GIFerator](https://www.teamcrafters.net/gif) - Madden + CFB GIF Maker
 * [⁠Iceberg Threads](https://icebergthreads.com/) - Iceberg Chart Generator
 * [Frinkiac](https://frinkiac.com/) - Simpsons Meme Generator
 * [Morbotron](https://morbotron.com/) - Futurama Meme Generator
@@ -326,6 +328,7 @@
 * [⁠ShareTextures](https://www.sharetextures.com/) - Textures
 * [⁠VasTexture](https://sites.google.com/view/infinitexture/) - Textures
 * [TextureCan](https://www.texturecan.com/) - Textures
+* [⁠PBRPX](https://library.pbrpx.com/asset?category=995) - Textures
 * [TexturesForFree](https://texturesforfree.com/) - Textures
 * [texture4photoshop](https://t.me/texture4photoshop) - Textures
 * [MatLib](https://matlib.gpuopen.com/main/materials/all) - Textures
@@ -356,7 +359,6 @@
 * [PSDLY](https://www.psdly.co.uk/)
 * [Unblast](https://unblast.com/)
 * [Gift4Designer](https://gift4designer.net/)
-* [CGPerec](https://t.me/cgperec)
 * [SearchGFX](https://searchgfx.com/)
 * [designersgan9](https://m.vk.com/designersgan9)
 * [Free_Design_Files](https://t.me/Free_Design_Files)
@@ -389,11 +391,23 @@
 * [PixelJoint](https://pixeljoint.com/) or [Lospec](https://lospec.com/) - Download / Share Pixel Art
 * [shot.cafe](https://shot.cafe/), [⁠StillsLab](https://stillslab.com/), [FanCaps](https://fancaps.net/), [Movie Screencaps](https://movie-screencaps.com/), [Animation Screencaps](https://animationscreencaps.com/), or [Film Grab](https://film-grab.com/) - Media Screenshots / Stills
 * [Free Classic Image](https://freeclassicimages.com/) - Vintage / Retro Image Collection / Some NSFW
+* [GetDeviantArt](https://getdeviantart.com/) - DeviantArt Downloader
 * [Footyrenders](https://www.footyrenders.com/) - Football Related Images
 * [PSDGraphics](https://www.psdgraphics.com/) - PSD Files
 * [Placeit](https://placeit.net/) - Image Templates
 * [MariaLetta](https://github.com/MariaLetta/mega-doodles-pack) - Free Doodles
 * [Block Posters](https://www.blockposters.com/), [PosterRazor](https://posterazor.sourceforge.io/) or [Rasterbator](https://rasterbator.net/) - Create Printable Posters
+
+***
+
+## ▷ Download Extensions
+
+* [Download all Images](https://webextension.org/listing/save-images.html) / [GitHub](https://github.com/belaviyo/save-images/)
+* [Cute Save Button](https://github.com/Dezaimasu/cute-button) / [Changing the Save Icon](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cute-save-button-icon.md)
+* [svgexport](https://svgexport.io/)
+* [SVG Gobbler](https://github.com/rossmoody/svg-gobbler)
+* [Image Picka](https://github.com/eight04/image-picka)
+* [⁠Image Downloader](https://github.com/PactInteractive/image-downloader)
 
 ***
 
@@ -480,7 +494,7 @@
 * [⁠Artgram](https://www.artgram.co/) - Online Art Gallery / Fanart / [Discord](https://discord.com/invite/tB227mBqfk)
 * [Artfol](https://www.artfol.app/) - Online Art Gallery / Fanart
 * [Cara](https://cara.app/) - Online Art Gallery / Fanart
-* [DeviantArt](https://www.deviantart.com/) - Online Art Gallery / Fanart
+* [DeviantArt](https://www.deviantart.com/) - Online Art Gallery / Fanart / [Downloader](https://getdeviantart.com/)
 * [InkBlot](https://inkblot.art/) - Online Art Gallery / Fanart / Requires Sign-Up
 * [⁠Zerochan](https://www.zerochan.net/?p=1) - Japanese Fanart / Some NSFW / [Discord](https://discord.gg/HkGgX6Qs3N)
 * [⁠PidgiWiki](https://www.pidgi.net/) - Video Game PNGs / [Discord](https://discord.gg/Eg9QahqpXf)
@@ -513,16 +527,6 @@
 
 ***
 
-## ▷ Download Extensions
-
-* [Download all Images](https://webextension.org/listing/save-images.html) / [GitHub](https://github.com/belaviyo/save-images/)
-* [Cute Save Button](https://github.com/Dezaimasu/cute-button) / [Changing the Save Icon](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/cute-save-button-icon.md)
-* [svgexport](https://svgexport.io/)
-* [SVG Gobbler](https://github.com/rossmoody/svg-gobbler)
-* [Image Picka](https://github.com/eight04/image-picka)
-
-***
-
 ## ▷ [Wallpapers](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/system-tools#wiki_.25B7_wallpapers)
 
 ***
@@ -531,9 +535,9 @@
 
 * ⭐ **[Thingiverse](https://www.thingiverse.com/)** or [Open3DLab](https://open3dlab.com/) - Share / Download 3D Models
 * ⭐ **[Printables](https://www.printables.com/)** - Find Practical 3D Models Ready for Printing
-* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/) / [GLB / FBX Export](https://greasyfork.org/scripts/600578), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models) or [3dsky](https://3dsky.org/) - Download 3D Models
+* [PolyHaven](https://polyhaven.com/), [CadNav](https://www.cadnav.com/), [Open3dModel](https://open3dmodel.com/), [Archibase](https://archibase.co/), [Sketchfab](https://sketchfab.com/) / [GLB / FBX Export](https://greasyfork.org/scripts/600578), [⁠Tripo Studio](https://studio.tripo3d.ai/) (temp mail), [3DArchive](https://t.me/ArchiveStl), [⁠3D Jungle](https://3djungle.net/), [All STL](https://t.me/allstll), [cgtrader](https://www.cgtrader.com/free-3d-models), [Raw Catalog](https://rawcatalog.com/) or [3dsky](https://3dsky.org/) - Download 3D Models
 * [Cults](https://cults3d.com/), [Thangs](https://thangs.com/), [MakerWorld](https://makerworld.com/) or [Pinshape](https://pinshape.com/) - Printable 3D Models / Requires Sign-Up
-* [⁠3DSearch](https://3dsearch.net/) / [Discord](https://discord.gg/BEYvDKEGkT), [⁠PrintWhat](https://printwhat.app/), [⁠3D Assets](https://3dassets.one/) or [STLFinder](https://www.stlfinder.com/) - Multi-Site 3D Model Search
+* [⁠3DSearch](https://3dsearch.net/) / [Discord](https://discord.gg/BEYvDKEGkT), [⁠3Dmdb](https://3dmdb.com/?free=True), [⁠PrintWhat](https://printwhat.app/), [⁠3D Assets](https://3dassets.one/) or [STLFinder](https://www.stlfinder.com/) - Multi-Site 3D Model Search
 * [3D Warehouse](https://3dwarehouse.sketchup.com/) - 3D Models Compatible with SketchUp / Requires Sign-Up
 * [Pack 3D Models](https://p3dm.ru/) - Vehicle / Character 3D Models
 * [Figurosity](https://figurosity.com/) - Human 3D Models
@@ -745,6 +749,7 @@
 * ⭐ **[JPEGView](https://github.com/KrokusPokus/JPEGView_L)** / Windows
 * [⁠Zeiger](https://zeigerviewer.com/) / Windows, macOS
 * [QuickView](https://quickview.viiv.top/) / Windows / [GitHub](https://github.com/justnullname/QuickView)
+* [⁠Fly Photos](https://github.com/riyasy/FlyPhotos) / Windows
 * [FastStone](https://www.faststone.org/index.htm) / Windows
 * [XnView MP](https://www.xnview.com/en/xnview/) / Windows, macOS, Linux
 * [Image Eye](https://www.fmjsoft.com/imageeye.html) / Windows
@@ -757,7 +762,6 @@
 * [PicView](https://picview.org/) / Windows, macOS
 * [Diffractor](https://www.diffractor.com/) / Windows / [GitHub](https://github.com/diffractor/diffractor)
 * [G'MIC](https://gmic.eu/) / Windows, Linux
-* [⁠FlyPhotos](https://github.com/riyasy/FlyPhotos) / Windows
 * [PhotoQt](https://photoqt.org/) / Windows, Linux / [GitHub](https://github.com/luspi/photoqt)
 * [ImagefanReloaded](https://github.com/mihnea-radulescu/imagefanreloaded) / Windows, Linux
 * [⁠Imagine](https://www.nyam.pe.kr/dev/imagine/) / Windows
@@ -782,15 +786,15 @@
 * [Lap](https://julyx10.github.io/lap/) / Windows, macOS, Linux / [GitHub](https://github.com/julyx10/lap)
 * [HomeGallery](https://home-gallery.org/) / Docker
 * [LibrePhotos](https://github.com/LibrePhotos/librephotos) / Docker
-* [Lychee](https://lycheeorg.github.io/) / Docker
+* [Lychee](https://lycheeorg.dev/) / Docker / [GitHub](https://github.com/LycheeOrg/Lychee)
 * [PhotoPrism](https://github.com/photoprism/photoprism) / Docker
 * [Photoview](https://github.com/photoview/photoview) / Docker
 * [Photonix](https://photonix.org/) / Docker
-* [Memories](https://memories.gallery/) - Self-host
-* [Piwigo](https://piwigo.org/) - Self-host
+* [Memories](https://memories.gallery/) - Self-host / [GitHub](https://github.com/pulsejet/memories)
+* [Piwigo](https://piwigo.org/) / Docker / [GitHub](https://github.com/Piwigo/Piwigo)
 * [PiGallery 2](https://bpatrik.github.io/pigallery2/) / Docker
 * [Chevereto](https://chevereto.com/) / Docker
-* [Photofield](https://github.com/SmilyOrg/photofield) - Self-host
+* [Photofield](https://photofield.dev/) - Self-host / [GitHub](https://github.com/SmilyOrg/photofield)
 * [⁠Urocissa](https://hsa00000.github.io/urocissa/) - Handles Millions of Images / Docker / [GitHub](https://github.com/hsa00000/urocissa)
 
 ***
@@ -799,7 +803,6 @@
 
 * ⭐ **[Postimages](https://postimages.org/)** - 32MB / Forever
 * [Rimgo](https://rimgo.codeberg.page/), [2](https://codeberg.org/rimgo/instances) - Imgur Frontend
-* [tixte](https://tixte.com/) - 15GB Storage Total / Forever / Requires Sign-Up
 * [lookimg](https://lookimg.com/) - 20MB / Forever / Requires Sign-Up
 * [Horizon](https://horizon.pics/) - 75MB (500MB Storage) / Forever / Requires Sign-Up
 * [imgchest](https://imgchest.com/) - 10MB (30MB with Account) / Forever
@@ -851,6 +854,7 @@
 * [KSnip](https://github.com/ksnip/ksnip) / Windows, macOS, Linux
 * [FuseBase Capture](https://thefusebase.com/screenshot) - Chrome-based Extension
 * [PixpinApp](https://pixpin.cn/) / Windows, macOS
+* [⁠ApexShot](https://apexshot.org/) / Windows, Linux / [GitHub](https://github.com/apex-shot/apexshot)
 * [ScreenshotX](https://screenshotx.com/) / Windows
 * [⁠Pilko](https://pilko.studio/) - Video Frame Capture Tool
 * [VideoToJPG](https://videotojpg.com/) - Video Frame Extraction / [Discord](https://discord.com/invite/PjJUPzrkRM)
